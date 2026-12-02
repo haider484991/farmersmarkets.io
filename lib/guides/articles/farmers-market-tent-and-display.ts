@@ -3,13 +3,13 @@ import type { Guide } from '../types'
 export const tentAndDisplayGuide: Guide = {
   slug: 'farmers-market-tent-and-display',
   title: 'Farmers Market Tent and Booth Display: A Vendor Setup Guide',
-  metaTitle: 'Farmers Market Tent & Booth Display Ideas',
+  metaTitle: 'Farmers Market Tent: Canopy, Weights & Setup',
   description:
-    'How to choose a farmers market tent, weigh it down safely, lay out your tables, and build a booth display that sells, with a full setup checklist.',
+    'Which canopy tent to buy for a farmers market stall: the 10x10 standard, straight vs slant legs, steel or aluminum, weights per leg, walls, and a setup checklist.',
   category: 'For Vendors',
   emoji: '⛺',
-  readingTime: 8,
-  updated: '2026-10-30',
+  readingTime: 10,
+  updated: '2026-12-03',
   intro: [
     'Shoppers decide whether to stop at a stall within a few seconds of walking past. A sturdy tent, a full table, and clear prices do more for your sales than almost anything else you can control on market day.',
     'This guide walks through a standard market setup from the ground up: the canopy, the weights that keep it there, the tables and covers, the display, the signs, and how you take payment. Check your own market’s vendor rules as you go. Many set requirements for tent size, color, and weights.',
@@ -21,7 +21,16 @@ export const tentAndDisplayGuide: Guide = {
       body: [
         'A 10x10-foot pop-up canopy is the standard farmers market stall. Most markets sell space in 10x10 units, so a bigger tent may cost you a second stall fee. Some markets also require a particular color, usually white, so read the vendor handbook before you buy.',
         'Pay for a commercial-grade frame if you plan to sell all season. Light recreational canopies made for a backyard party bend and break after a few windy market days. Look for a steel frame, a heavy fabric top, and a wheeled storage bag, because you will be carrying it from the car every week.',
+        'Steel or aluminum both work if the frame is commercial grade. Steel is heavier and usually costs less. Aluminum is lighter to carry and won’t rust, but costs more for the same strength. If you set up alone every week, the lighter frame is worth a look.',
       ],
+    },
+    {
+      heading: 'Straight-leg or slant-leg?',
+      body: [
+        'Buy a straight-leg canopy for market selling. On a slant-leg (A-frame) canopy the legs angle outward, so the shaded roof is smaller than the space the legs take up. A slant-leg tent sold as 10x10 often has a 10x10 base with a roof of about 8x8 feet, or a 10x10 roof on a wider base that won’t fit a 10x10 stall.',
+        'A straight-leg canopy gives you the full 10x10 roof over the full 10x10 stall. Side walls fit it, tables can sit right against the legs, and you can line up with the vendors on either side. Slant-leg tents are lighter and cheaper, which is fine for an occasional craft fair, but not for a weekly market.',
+      ],
+      tip: 'Check the roof size, not just the base size, on any canopy listing. “10x10” on a slant-leg tent usually means the footprint.',
     },
     {
       heading: 'Weigh down every leg',
@@ -31,6 +40,14 @@ export const tentAndDisplayGuide: Guide = {
         'Put the weights on as soon as the canopy is up, before you unload anything else. Take them off last when you pack up.',
       ],
       tip: 'If the wind picks up, lower the canopy to its shortest leg height. A lower tent catches less wind and is far less likely to lift.',
+    },
+    {
+      heading: 'Get it from the car to your stall',
+      gear: ['rollingCart', 'wagon'],
+      body: [
+        'A full setup is heavy. Four canopy weights alone can add up to 160 pounds, before the tables, crates, and coolers, and vendor parking is often a long walk from your stall. A folding cart or wagon cuts the number of trips and saves your back at the end of a long day.',
+        'Load in the order you set up: canopy and weights first, then tables, then display and product. At the end of the day, pack in reverse, and take the weights off last.',
+      ],
     },
     {
       heading: 'Add a wall for sun and wind',
@@ -88,6 +105,7 @@ export const tentAndDisplayGuide: Guide = {
         headers: ['Category', 'Bring'],
         rows: [
           ['Shelter', '10x10 canopy, weights for every leg, side wall'],
+          ['Getting there', 'Folding cart or wagon, bungee cords'],
           ['Tables', 'Folding tables, floor-length cloths, a stool or chair'],
           ['Display', 'Crates, baskets, risers, bins for restock'],
           ['Signs', 'Price signs, chalk markers, banner with your name'],
@@ -109,6 +127,16 @@ export const tentAndDisplayGuide: Guide = {
       question: 'How much weight does a canopy need at a farmers market?',
       answer:
         'Many markets require weights on every leg and set a minimum, commonly 25 to 40 pounds per leg. Ask your market manager for the exact rule, since it is often a condition of selling.',
+    },
+    {
+      question: 'Should I buy a straight-leg or slant-leg canopy for a farmers market?',
+      answer:
+        'Straight-leg. Its roof covers the full 10x10 stall, side walls fit it, and tables can sit against the legs. A slant-leg canopy’s roof is smaller than its footprint, so you get less shade for the same stall space.',
+    },
+    {
+      question: 'What color canopy is best for a farmers market?',
+      answer:
+        'White, unless your market says otherwise. Many markets require white, it stays cooler in the sun, and it doesn’t tint your produce the way a blue or red top colors the light underneath it.',
     },
     {
       question: 'Do I need a commercial-grade canopy?',

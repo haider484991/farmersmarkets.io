@@ -5,6 +5,8 @@ export const AMAZON_TAG = 'farmersmarketsio-20'
 
 export interface GearItem {
   name: string
+  /** A few words for the compact phone strip on market pages (components/gear/PicksStrip.tsx). */
+  short?: string
   why: string
   asin: string
 }
@@ -15,32 +17,38 @@ export interface GearItem {
  *
  * Every item is a real Amazon US listing checked on 2026-10-30: an organic (not
  * sponsored) result, rated 4.3 stars or better, in stock with an Add to Cart
- * button. Names and reasons are ours. No prices are shown, because Amazon only
- * allows prices that come from its API.
+ * button. Names and reasons are ours. Photos and prices are shown only when they
+ * come from Amazon's API (lib/amazonProducts.ts), as Amazon requires; until the
+ * Associates account qualifies for the API, the picks are text only.
  */
 export const GEAR = {
   produceBags: {
     name: 'Earthwise reusable mesh produce bags (set of 9)',
+    short: 'Mesh produce bags',
     why: 'See-through, so vendors can weigh produce without unpacking it, and they are washable.',
     asin: 'B005E2QRPG',
   },
   marketTote: {
     name: 'VeraMia canvas grocery bags with pockets (set of 3)',
+    short: 'Canvas market totes',
     why: 'Heavy canvas with a shoulder strap, so a full haul of squash and jars stays on your shoulder.',
     asin: 'B09P7LV1CS',
   },
   coolerBag: {
     name: 'Creative Green Life jumbo insulated cooler bag',
+    short: 'Insulated cooler bag',
     why: 'Keeps meat, cheese, and eggs cold on the drive home.',
     asin: 'B081LM4H92',
   },
   wagon: {
     name: 'Amazon Basics collapsible utility wagon',
+    short: 'Folding wagon',
     why: 'Rolls flats of plants, pumpkins, and heavy bags across a big market lot, then folds into the trunk.',
     asin: 'B07W4JBRTM',
   },
   herbKeeper: {
     name: 'OXO Good Grips GreenSaver herb keeper',
+    short: 'Herb keeper',
     why: 'Holds stems in water inside the fridge, so cilantro and parsley last days longer.',
     asin: 'B073SHH2TZ',
   },

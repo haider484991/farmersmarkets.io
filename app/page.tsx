@@ -8,7 +8,19 @@ import { Button } from '@/components/ui/Button'
 import { STATE_NAMES } from '@/lib/utils'
 import type { Market, Location } from '@/types/database'
 
+/**
+ * Written for Bing, which shows this page for "local farmers market hours"
+ * (3,123 impressions at position 8 and no clicks, Jul to Oct 2026) while the
+ * old title, "FarmersMarkets.io - Find Local Farmers Markets Near You", never
+ * mentioned hours. Google sends almost nothing to the homepage (its "near me"
+ * searches land on market pages), so the change carries no Google risk.
+ * Bing and Yahoo visitors also click the Amazon picks 3 to 4 times as often as
+ * Google visitors.
+ */
 export const metadata: Metadata = {
+  title: { absolute: 'Local Farmers Market Hours, Days & Locations Near You' },
+  description:
+    'Find local farmers markets near you. Check market days and hours, get directions, and see what each one sells and whether it takes SNAP/EBT. 8,600+ US markets.',
   alternates: { canonical: '/' },
 }
 
@@ -52,9 +64,9 @@ export default async function HomePage() {
               Near You
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-600">
-              Discover {totalMarkets?.toLocaleString() || '5,000+'} farmers markets across the
-              United States. Fresh produce, local artisans, and community
-              connections await.
+              Check the days, hours, and directions for {totalMarkets?.toLocaleString() || '8,600+'}{' '}
+              farmers markets across the United States, and see what each one sells before
+              you go.
             </p>
 
             {/* Search Bar */}

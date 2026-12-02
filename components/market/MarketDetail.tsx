@@ -19,6 +19,7 @@ import { generateMarketDescription } from '@/lib/content'
 import { gearForMarket } from '@/lib/gear'
 import { Button } from '@/components/ui/Button'
 import { GearPicks } from '@/components/gear/GearPicks'
+import { PicksStrip } from '@/components/gear/PicksStrip'
 import { FavoriteButton } from './FavoriteButton'
 import { SingleMarketMap } from '@/components/map/MapView'
 
@@ -45,6 +46,7 @@ export function MarketDetail({ market, userId, isFavorited = false }: MarketDeta
   const schedule = market.schedule as MarketSchedule | null
   const products = market.products as MarketProducts | null
   const paymentMethods = market.payment_methods as PaymentMethods | null
+  const picks = gearForMarket(products, market.name)
   const photos = (market.photos as string[]) || []
   const allPhotos = market.featured_image
     ? [market.featured_image, ...photos.filter((p) => p !== market.featured_image)]
@@ -251,6 +253,9 @@ export function MarketDetail({ market, userId, isFavorited = false }: MarketDeta
           </div>
         )}
 
+        {/* Phones only: a short version of "What to bring" right under the hours */}
+        <PicksStrip items={picks} boxId="what-to-bring" />
+
         {/* Season */}
         {(market.season_start || market.season_end) && (
           <div className="bg-white rounded-xl border border-gray-200 p-6">
@@ -370,11 +375,16 @@ export function MarketDetail({ market, userId, isFavorited = false }: MarketDeta
       {/* What to bring — reminders from the market's own payment data, plus
           Amazon picks chosen from what it sells (lib/gear.ts) */}
       <GearPicks
+        id="what-to-bring"
         heading={`What to bring to ${market.name}`}
         notes={visitNotes(paymentMethods)}
-        items={gearForMarket(products, market.name)}
+        items={picks}
         placement="market"
-        more={{ href: '/guides/best-farmers-market-bags', label: 'What to carry your haul home in' }}
+        more={[
+          { href: '/guides/best-farmers-market-bags', label: 'What to carry your haul home in' },
+          // Vendors look up the markets they sell at; this sends them to the setup guide.
+          { href: '/guides/farmers-market-tent-and-display', label: 'Selling here? Farmers market tent and booth setup guide' },
+        ]}
       />
 
       {/* Map */}
